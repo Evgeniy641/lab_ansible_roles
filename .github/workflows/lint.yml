@@ -2,6 +2,8 @@ name: ansible-link
 on:
   push:
     branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
 jobs:
   build:
     name: Ansible Lint
