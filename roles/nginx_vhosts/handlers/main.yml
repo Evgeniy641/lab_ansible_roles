@@ -1,0 +1,5 @@
+---
+- name: Restart nginx
+  ansimble.builtin.systemd:
+    name: nginx
+    state: restarted
